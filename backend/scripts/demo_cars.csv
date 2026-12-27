@@ -1,0 +1,2 @@
+brand_name,brand_country,brand_description,series_name,series_level,model_name,model_year,price_min,price_max,energy_type,car_type,seats,range_km,fuel_consumption,electric_consumption,power_kw,torque_nm,length_mm,width_mm,height_mm,wheelbase_mm,drive_type,smart_driving_level,description,is_demo,image_urls
+星途汽车,中国,主打紧凑型纯电轿车的品牌,星途 E 系列,轿车,星途 E1 2026款,2026,9.98,12.98,纯电,轿车,5,430,,12.50,120,260,4680,1850,1480,2780,前驱,L2,紧凑型纯电轿车，适合城市通勤,false,https://placehold.co/800x450?text=Xingtu+E1
