@@ -1,0 +1,1 @@
+"""AutoMate AI backend application package."""
